@@ -4,12 +4,17 @@
     {
         static void Main(string[] args)
         {
-            string name;
-            string password;
+            const string user = "Admin",password = "password";
             Console.Write("Voer je naam in: ");
-            name = Console.ReadLine();
+            string InputName = Console.ReadLine();
             Console.Write("Voer je passwoord in: ");
-            password = Console.ReadLine();
+            string InputPassword = Console.ReadLine();
+            if (user == InputName && password == InputPassword)
+            {
+                Console.WriteLine($"Welkom {user}!");
+                return;
+            }
+
         }
     }
 }
